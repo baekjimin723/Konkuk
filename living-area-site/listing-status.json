@@ -1,10 +1,77 @@
 {
-  "checked_at": "2026-11-29T23:58:26+00:00",
-  "before": 309,
-  "active_or_unconfirmed": 309,
-  "removed_this_run": 0,
+  "checked_at": "2026-11-30T07:55:34+00:00",
+  "before": 312,
+  "active_or_unconfirmed": 301,
+  "removed_this_run": 11,
   "unknown_this_run": 0,
-  "removed": [],
+  "removed": [
+    {
+      "id": "4873806",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/4873806",
+      "reason": "http:404"
+    },
+    {
+      "id": "4911257",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/4911257",
+      "reason": "http:404"
+    },
+    {
+      "id": "3957426",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/3957426",
+      "reason": "http:404"
+    },
+    {
+      "id": "4980900",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/4980900",
+      "reason": "http:404"
+    },
+    {
+      "id": "5001951",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/5001951",
+      "reason": "http:404"
+    },
+    {
+      "id": "4979833",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/4979833",
+      "reason": "http:404"
+    },
+    {
+      "id": "4962682",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/4962682",
+      "reason": "marker:숨김 처리된 게시글"
+    },
+    {
+      "id": "4954864",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/4954864",
+      "reason": "http:404"
+    },
+    {
+      "id": "3632112",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/3632112",
+      "reason": "marker:숨김 처리된 게시글"
+    },
+    {
+      "id": "5167042",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/5167042",
+      "reason": "http:404"
+    },
+    {
+      "id": "5147841",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/5147841",
+      "reason": "http:404"
+    }
+  ],
   "unknown": [],
   "policy": "Definitive 404/410, provider redirect, or visible inactive marker only. Temporary/network failures are retained."
 }
