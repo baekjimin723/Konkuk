@@ -1,62 +1,38 @@
 {
-  "checked_at": "2026-12-01T09:58:33+00:00",
-  "before": 299,
-  "active_or_unconfirmed": 290,
-  "removed_this_run": 9,
+  "checked_at": "2026-12-02T07:50:49+00:00",
+  "before": 296,
+  "active_or_unconfirmed": 291,
+  "removed_this_run": 5,
   "unknown_this_run": 0,
   "removed": [
     {
-      "id": "3331412",
+      "id": "4809070",
       "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/3331412",
+      "url": "https://realty.daangn.com/articles/4809070",
       "reason": "http:404"
     },
     {
-      "id": "4760990",
+      "id": "4647629",
       "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4760990",
+      "url": "https://realty.daangn.com/articles/4647629",
       "reason": "http:404"
     },
     {
-      "id": "4135720",
+      "id": "4871836",
       "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4135720",
-      "reason": "marker:숨김 처리된 게시글"
-    },
-    {
-      "id": "4974379",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4974379",
+      "url": "https://realty.daangn.com/articles/4871836",
       "reason": "http:404"
     },
     {
-      "id": "5093763",
+      "id": "4951177",
       "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5093763",
-      "reason": "marker:숨김 처리된 게시글"
-    },
-    {
-      "id": "4967553",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4967553",
+      "url": "https://realty.daangn.com/articles/4951177",
       "reason": "http:404"
     },
     {
-      "id": "5138077",
+      "id": "5166880",
       "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5138077",
-      "reason": "http:404"
-    },
-    {
-      "id": "5170912",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5170912",
-      "reason": "http:404"
-    },
-    {
-      "id": "5078077",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5078077",
+      "url": "https://realty.daangn.com/articles/5166880",
       "reason": "http:404"
     }
   ],
