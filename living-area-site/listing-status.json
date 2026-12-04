@@ -1,69 +1,27 @@
 {
-  "checked_at": "2026-12-04T07:00:11+00:00",
-  "before": 290,
+  "checked_at": "2026-12-04T15:50:28+00:00",
+  "before": 283,
   "active_or_unconfirmed": 280,
-  "removed_this_run": 10,
+  "removed_this_run": 3,
   "unknown_this_run": 0,
   "removed": [
     {
-      "id": "4580281",
+      "id": "4451770",
       "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4580281",
+      "url": "https://realty.daangn.com/articles/4451770",
       "reason": "marker:숨김 처리된 게시글"
     },
     {
-      "id": "4906676",
+      "id": "4938940",
       "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4906676",
-      "reason": "marker:숨김 처리된 게시글"
-    },
-    {
-      "id": "3041045",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/3041045",
+      "url": "https://realty.daangn.com/articles/4938940",
       "reason": "http:404"
     },
     {
-      "id": "4971114",
+      "id": "5241824",
       "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4971114",
-      "reason": "http:404"
-    },
-    {
-      "id": "4996460",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4996460",
-      "reason": "http:404"
-    },
-    {
-      "id": "4919172",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4919172",
-      "reason": "http:404"
-    },
-    {
-      "id": "5079804",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5079804",
-      "reason": "marker:숨김 처리된 게시글"
-    },
-    {
-      "id": "4969057",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4969057",
-      "reason": "http:404"
-    },
-    {
-      "id": "5114346",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5114346",
-      "reason": "http:404"
-    },
-    {
-      "id": "5168541",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5168541",
-      "reason": "http:404"
+      "url": "https://realty.daangn.com/articles/5241824",
+      "reason": "marker:계약 완료"
     }
   ],
   "unknown": [],
