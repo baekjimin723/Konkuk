@@ -1,10 +1,17 @@
 {
-  "checked_at": "2026-12-04T22:47:16+00:00",
-  "before": 280,
-  "active_or_unconfirmed": 280,
-  "removed_this_run": 0,
+  "checked_at": "2026-12-05T03:52:54+00:00",
+  "before": 286,
+  "active_or_unconfirmed": 285,
+  "removed_this_run": 1,
   "unknown_this_run": 0,
-  "removed": [],
+  "removed": [
+    {
+      "id": "4940016",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/4940016",
+      "reason": "http:404"
+    }
+  ],
   "unknown": [],
   "policy": "Definitive 404/410, provider redirect, or visible inactive marker only. Temporary/network failures are retained."
 }
