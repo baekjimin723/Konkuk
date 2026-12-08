@@ -1,126 +1,29 @@
 {
-  "checked_at": "2026-12-07T23:23:07+00:00",
-  "before": 289,
-  "active_or_unconfirmed": 288,
-  "removed_this_run": 1,
-  "unknown_this_run": 18,
+  "checked_at": "2026-12-08T08:30:47+00:00",
+  "before": 296,
+  "active_or_unconfirmed": 293,
+  "removed_this_run": 3,
+  "unknown_this_run": 0,
   "removed": [
-    {
-      "id": "4956688",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4956688",
-      "reason": "marker:숨김 처리된 게시글"
-    }
-  ],
-  "unknown": [
-    {
-      "id": "4611119",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4611119",
-      "reason": "network:ReadTimeout"
-    },
-    {
-      "id": "4193765",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4193765",
-      "reason": "network:ReadTimeout"
-    },
     {
       "id": "4712883",
       "source": "당근부동산",
       "url": "https://realty.daangn.com/articles/4712883",
-      "reason": "network:ReadTimeout"
+      "reason": "http:404"
     },
     {
-      "id": "4863202",
+      "id": "4885184",
       "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4863202",
-      "reason": "network:ReadTimeout"
+      "url": "https://realty.daangn.com/articles/4885184",
+      "reason": "http:404"
     },
     {
-      "id": "4957712",
+      "id": "4850598",
       "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4957712",
-      "reason": "network:ReadTimeout"
-    },
-    {
-      "id": "4755393",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4755393",
-      "reason": "network:ReadTimeout"
-    },
-    {
-      "id": "4440246",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4440246",
-      "reason": "network:ReadTimeout"
-    },
-    {
-      "id": "4969070",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4969070",
-      "reason": "network:ReadTimeout"
-    },
-    {
-      "id": "5017399",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5017399",
-      "reason": "network:ReadTimeout"
-    },
-    {
-      "id": "5024480",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5024480",
-      "reason": "network:ReadTimeout"
-    },
-    {
-      "id": "4927294",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4927294",
-      "reason": "network:ReadTimeout"
-    },
-    {
-      "id": "4977940",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4977940",
-      "reason": "network:ReadTimeout"
-    },
-    {
-      "id": "4952031",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4952031",
-      "reason": "http:503"
-    },
-    {
-      "id": "5024681",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5024681",
-      "reason": "http:503"
-    },
-    {
-      "id": "4920277",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4920277",
-      "reason": "network:ReadTimeout"
-    },
-    {
-      "id": "4511034",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4511034",
-      "reason": "network:ReadTimeout"
-    },
-    {
-      "id": "2916966",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/2916966",
-      "reason": "network:ReadTimeout"
-    },
-    {
-      "id": "4980069",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4980069",
-      "reason": "network:ReadTimeout"
+      "url": "https://realty.daangn.com/articles/4850598",
+      "reason": "http:404"
     }
   ],
+  "unknown": [],
   "policy": "Definitive 404/410, provider redirect, or visible inactive marker only. Temporary/network failures are retained."
 }
