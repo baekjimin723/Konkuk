@@ -1,38 +1,56 @@
 {
-  "checked_at": "2026-12-15T16:04:27+00:00",
-  "before": 290,
-  "active_or_unconfirmed": 285,
-  "removed_this_run": 5,
+  "checked_at": "2026-12-16T07:41:06+00:00",
+  "before": 286,
+  "active_or_unconfirmed": 278,
+  "removed_this_run": 8,
   "unknown_this_run": 0,
   "removed": [
     {
-      "id": "5101284",
+      "id": "1914562",
       "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5101284",
+      "url": "https://realty.daangn.com/articles/1914562",
       "reason": "http:404"
     },
     {
-      "id": "5219753",
+      "id": "daangn-4185138",
       "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5219753",
+      "url": "https://realty.daangn.com/articles/4185138",
+      "reason": "http:404"
+    },
+    {
+      "id": "4116045",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/4116045",
+      "reason": "http:404"
+    },
+    {
+      "id": "5174252",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/5174252",
+      "reason": "http:404"
+    },
+    {
+      "id": "5191695",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/5191695",
+      "reason": "http:404"
+    },
+    {
+      "id": "5214609",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/5214609",
+      "reason": "http:404"
+    },
+    {
+      "id": "5163927",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/5163927",
       "reason": "marker:숨김 처리된 게시글"
     },
     {
-      "id": "5282086",
+      "id": "5318782",
       "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5282086",
-      "reason": "http:404"
-    },
-    {
-      "id": "5250947",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5250947",
-      "reason": "http:404"
-    },
-    {
-      "id": "5342868",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5342868",
+      "url": "https://realty.daangn.com/articles/5318782",
       "reason": "http:404"
     }
   ],
