@@ -1,7 +1,13 @@
 {
-  "before": 286,
-  "cached_real_photos": 286,
-  "removed_without_cached_real_photo": 0,
-  "newly_cached_this_run": 3,
-  "failed": []
+  "before": 288,
+  "cached_real_photos": 287,
+  "removed_without_cached_real_photo": 1,
+  "newly_cached_this_run": 7,
+  "failed": [
+    {
+      "id": "5074171",
+      "source": "당근부동산",
+      "reason": "no_actual_image"
+    }
+  ]
 }
