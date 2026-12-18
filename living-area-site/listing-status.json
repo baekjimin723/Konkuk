@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-18T18:46:07+00:00",
-  "before": 292,
-  "active_or_unconfirmed": 291,
+  "checked_at": "2026-12-18T22:28:55+00:00",
+  "before": 301,
+  "active_or_unconfirmed": 300,
   "removed_this_run": 1,
   "unknown_this_run": 0,
   "removed": [
     {
-      "id": "4957712",
+      "id": "5404043",
       "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4957712",
-      "reason": "http:404"
+      "url": "https://realty.daangn.com/articles/5404043",
+      "reason": "marker:계약 완료"
     }
   ],
   "unknown": [],
