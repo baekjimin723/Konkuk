@@ -1,7 +1,7 @@
 {
-  "before": 301,
-  "cached_real_photos": 301,
+  "before": 305,
+  "cached_real_photos": 305,
   "removed_without_cached_real_photo": 0,
-  "newly_cached_this_run": 10,
+  "newly_cached_this_run": 5,
   "failed": []
 }
