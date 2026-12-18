@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-18T14:01:36+00:00",
-  "before": 293,
-  "active_or_unconfirmed": 292,
+  "checked_at": "2026-12-18T18:46:07+00:00",
+  "before": 292,
+  "active_or_unconfirmed": 291,
   "removed_this_run": 1,
   "unknown_this_run": 0,
   "removed": [
     {
-      "id": "4796829",
+      "id": "4957712",
       "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4796829",
+      "url": "https://realty.daangn.com/articles/4957712",
       "reason": "http:404"
     }
   ],
