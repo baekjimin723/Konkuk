@@ -1,33 +1,15 @@
 {
-  "checked_at": "2026-12-20T08:20:25+00:00",
-  "before": 327,
-  "active_or_unconfirmed": 323,
-  "removed_this_run": 4,
+  "checked_at": "2026-12-20T14:40:48+00:00",
+  "before": 331,
+  "active_or_unconfirmed": 330,
+  "removed_this_run": 1,
   "unknown_this_run": 0,
   "removed": [
     {
-      "id": "5251845",
+      "id": "5088351",
       "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5251845",
-      "reason": "http:404"
-    },
-    {
-      "id": "3454115",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/3454115",
+      "url": "https://realty.daangn.com/articles/5088351",
       "reason": "marker:숨김 처리된 게시글"
-    },
-    {
-      "id": "5401366",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5401366",
-      "reason": "http:404"
-    },
-    {
-      "id": "5376389",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5376389",
-      "reason": "http:404"
     }
   ],
   "unknown": [],
