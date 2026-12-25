@@ -1,29 +1,10 @@
 {
-  "checked_at": "2026-12-25T16:27:24+00:00",
-  "before": 361,
-  "active_or_unconfirmed": 358,
-  "removed_this_run": 3,
+  "checked_at": "2026-12-25T21:30:47+00:00",
+  "before": 359,
+  "active_or_unconfirmed": 359,
+  "removed_this_run": 0,
   "unknown_this_run": 0,
-  "removed": [
-    {
-      "id": "4961310",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4961310",
-      "reason": "marker:숨김 처리된 게시글"
-    },
-    {
-      "id": "5006161",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5006161",
-      "reason": "http:404"
-    },
-    {
-      "id": "5024681",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5024681",
-      "reason": "http:404"
-    }
-  ],
+  "removed": [],
   "unknown": [],
   "policy": "Definitive 404/410, provider redirect, or visible inactive marker only. Temporary/network failures are retained."
 }
