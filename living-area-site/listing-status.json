@@ -1,10 +1,47 @@
 {
-  "checked_at": "2026-12-30T02:46:57+00:00",
-  "before": 369,
-  "active_or_unconfirmed": 369,
-  "removed_this_run": 0,
+  "checked_at": "2026-12-30T09:57:11+00:00",
+  "before": 373,
+  "active_or_unconfirmed": 367,
+  "removed_this_run": 6,
   "unknown_this_run": 0,
-  "removed": [],
+  "removed": [
+    {
+      "id": "4916147",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/4916147",
+      "reason": "http:404"
+    },
+    {
+      "id": "3691756",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/3691756",
+      "reason": "http:404"
+    },
+    {
+      "id": "4190112",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/4190112",
+      "reason": "http:404"
+    },
+    {
+      "id": "5108546",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/5108546",
+      "reason": "http:404"
+    },
+    {
+      "id": "5465374",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/5465374",
+      "reason": "http:404"
+    },
+    {
+      "id": "5514700",
+      "source": "당근부동산",
+      "url": "https://realty.daangn.com/articles/5514700",
+      "reason": "marker:숨김 처리된 게시글"
+    }
+  ],
   "unknown": [],
   "policy": "Definitive 404/410, provider redirect, or visible inactive marker only. Temporary/network failures are retained."
 }
