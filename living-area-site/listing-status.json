@@ -1,41 +1,10 @@
 {
-  "checked_at": "2027-01-01T15:53:33+00:00",
-  "before": 381,
-  "active_or_unconfirmed": 376,
-  "removed_this_run": 5,
+  "checked_at": "2027-01-01T22:06:12+00:00",
+  "before": 380,
+  "active_or_unconfirmed": 380,
+  "removed_this_run": 0,
   "unknown_this_run": 0,
-  "removed": [
-    {
-      "id": "4425699",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4425699",
-      "reason": "marker:숨김 처리된 게시글"
-    },
-    {
-      "id": "4899946",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4899946",
-      "reason": "marker:숨김 처리된 게시글"
-    },
-    {
-      "id": "4900890",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4900890",
-      "reason": "marker:숨김 처리된 게시글"
-    },
-    {
-      "id": "4980114",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/4980114",
-      "reason": "http:404"
-    },
-    {
-      "id": "5405233",
-      "source": "당근부동산",
-      "url": "https://realty.daangn.com/articles/5405233",
-      "reason": "marker:숨김 처리된 게시글"
-    }
-  ],
+  "removed": [],
   "unknown": [],
   "policy": "Definitive 404/410, provider redirect, or visible inactive marker only. Temporary/network failures are retained."
 }
